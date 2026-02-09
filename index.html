@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TED - HR | Comfamiliar Risaralda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .phase-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .phase-card:hover {
+            transform: translateX(8px);
+            border-color: #3b82f6; /* blue-500 */
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .progress-bar-fill {
+            transition: width 1s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen p-6 lg:p-10">
+
+    <div class="max-w-7xl mx-auto">
+        <!-- Barra de Estado / Navegación -->
+        <nav class="flex flex-col md:flex-row justify-between items-center mb-10 gap-4">
+            <div class="flex items-center gap-3">
+                <div class="p-2 bg-blue-600 rounded-lg shadow-blue-200 shadow-lg text-white">
+                    <i data-lucide="layout-dashboard" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-slate-900 leading-tight">Project Management: TED - HR</h1>
+                    <p class="text-sm text-slate-500 font-medium">Comfamiliar Risaralda • Plan 2026</p>
+                </div>
+            </div>
+            <div class="flex gap-2">
+                <span class="px-4 py-1 bg-white border border-slate-200 rounded-full text-xs font-bold text-slate-600 shadow-sm flex items-center gap-2">
+                    <i data-lucide="clock" class="w-3.5 h-3.5 text-blue-500"></i> 16 Semanas Estimadas
+                </span>
+                <span class="px-4 py-1 bg-emerald-100 text-emerald-700 rounded-full text-xs font-bold shadow-sm flex items-center gap-2 border border-emerald-200">
+                    <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Estado: Activo
+                </span>
+            </div>
+        </nav>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Columna Izquierda: Pipeline de Implementación -->
+            <div class="lg:col-span-8 space-y-4">
+                <h2 class="text-sm font-bold text-slate-400 uppercase tracking-widest mb-4 ml-2">Pipeline de Implementación</h2>
+                
+                <!-- Fase 01 -->
+                <div class="phase-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                    <div class="flex items-stretch gap-6">
+                        <div class="flex flex-col items-center justify-center w-20 rounded-xl bg-blue-50 text-blue-600 font-black text-2xl shrink-0">
+                            <span class="text-[10px] opacity-50 mb-1">FASE</span>01
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start mb-2">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-800">Cimientos & Compliance</h3>
+                                    <p class="text-sm text-slate-500">Semanas 1-3</p>
+                                </div>
+                                <span class="text-[10px] font-bold uppercase px-2 py-1 rounded-md bg-blue-100 text-blue-700 border border-blue-200">Configuración</span>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-blue-500"></div>Validación Ley 527</div>
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-blue-500"></div>Firma Electrónica</div>
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-blue-500"></div>Expedientes Digitales</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fase 02 -->
+                <div class="phase-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                    <div class="flex items-stretch gap-6">
+                        <div class="flex flex-col items-center justify-center w-20 rounded-xl bg-cyan-50 text-cyan-600 font-black text-2xl shrink-0">
+                            <span class="text-[10px] opacity-50 mb-1">FASE</span>02
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start mb-2">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-800">Atracción Digital</h3>
+                                    <p class="text-sm text-slate-500">Semanas 4-7</p>
+                                </div>
+                                <span class="text-[10px] font-bold uppercase px-2 py-1 rounded-md bg-cyan-100 text-cyan-700 border border-cyan-200">Implementación</span>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-cyan-500"></div>Portal Buk</div>
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-cyan-500"></div>Carga Educación</div>
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-cyan-500"></div>Validación OCR</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fase 03 -->
+                <div class="phase-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                    <div class="flex items-stretch gap-6">
+                        <div class="flex flex-col items-center justify-center w-20 rounded-xl bg-indigo-50 text-indigo-600 font-black text-2xl shrink-0">
+                            <span class="text-[10px] opacity-50 mb-1">FASE</span>03
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start mb-2">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-800">Onboarding & SST</h3>
+                                    <p class="text-sm text-slate-500">Semanas 8-11</p>
+                                </div>
+                                <span class="text-[10px] font-bold uppercase px-2 py-1 rounded-md bg-indigo-100 text-indigo-700 border border-indigo-200">Crítico</span>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-indigo-500"></div>Inducción SST</div>
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-indigo-500"></div>Bloqueo Contrato</div>
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-indigo-500"></div>Integración IT</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fase 04 -->
+                <div class="phase-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                    <div class="flex items-stretch gap-6">
+                        <div class="flex flex-col items-center justify-center w-20 rounded-xl bg-emerald-50 text-emerald-600 font-black text-2xl shrink-0">
+                            <span class="text-[10px] opacity-50 mb-1">FASE</span>04
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start mb-2">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-800">Despliegue Total</h3>
+                                    <p class="text-sm text-slate-500">Semanas 12-16</p>
+                                </div>
+                                <span class="text-[10px] font-bold uppercase px-2 py-1 rounded-md bg-emerald-100 text-emerald-700 border border-emerald-200">Cierre</span>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-emerald-500"></div>Firma Masiva</div>
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-emerald-500"></div>Afiliaciones</div>
+                                <div class="flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100"><div class="w-1.5 h-1.5 rounded-full bg-emerald-500"></div>Cero Papel</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Panel de Control -->
+            <div class="lg:col-span-4 space-y-6">
+                
+                <!-- Focos de Control -->
+                <div class="bg-slate-900 rounded-3xl p-6 text-white shadow-2xl relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h3 class="text-lg font-bold mb-4 flex items-center gap-2 text-white">
+                            <i data-lucide="alert-triangle" class="text-yellow-400"></i>
+                            Focos de Control
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="border-l-2 border-yellow-400 pl-4 py-1">
+                                <p class="text-[10px] font-bold text-yellow-400 uppercase tracking-wider">Seguridad (SST)</p>
+                                <p class="text-xs text-slate-300">Validación obligatoria pre-firma para cumplimiento ARL.</p>
+                            </div>
+                            <div class="border-l-2 border-blue-400 pl-4 py-1">
+                                <p class="text-[10px] font-bold text-blue-400 uppercase tracking-wider">Infraestructura IT</p>
+                                <p class="text-xs text-slate-300">Habilitación de usuarios vía API de Buk.</p>
+                            </div>
+                            <div class="border-l-2 border-emerald-400 pl-4 py-1">
+                                <p class="text-[10px] font-bold text-emerald-400 uppercase tracking-wider">Legal Comfamiliar</p>
+                                <p class="text-xs text-slate-300">Trazabilidad para auditorías de SuperSubsidio.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <i data-lucide="shield-alert" class="absolute -bottom-4 -right-4 w-32 h-32 text-white/10"></i>
+                </div>
+
+                <!-- Objetivos de Impacto -->
+                <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+                    <h3 class="text-lg font-bold text-slate-800 mb-6 flex items-center gap-2">
+                        <i data-lucide="target" class="text-blue-600"></i>
+                        Objetivos de Impacto
+                    </h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-[10px] font-bold mb-2">
+                                <span class="text-slate-500 uppercase">Lead Time Onboarding</span>
+                                <span class="text-blue-600">85%</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                                <div class="progress-bar-fill h-full bg-blue-500 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-[10px] font-bold mb-2">
+                                <span class="text-slate-500 uppercase">Ahorro Administrativo</span>
+                                <span class="text-emerald-600">92%</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                                <div class="progress-bar-fill h-full bg-emerald-500 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-[10px] font-bold mb-2">
+                                <span class="text-slate-500 uppercase">Cumplimiento Normativo</span>
+                                <span class="text-indigo-600">100%</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                                <div class="progress-bar-fill h-full bg-indigo-500 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botón de Acción -->
+                <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-2xl shadow-lg shadow-blue-100 transition-all flex items-center justify-center gap-2 group">
+                    Descargar Reporte Ejecutivo
+                    <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Inicializar iconos de Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>
